@@ -1,0 +1,20 @@
+{
+  "name": "mon_module",
+  "package": "205-djenu",
+  "version": "1.0.0",
+  "title": "مكتبة mon_module للغة APL",
+  "description": "مكتبة mon_module للغة APL. كلمات عربية للغة APL تلف حزمة mon_module.",
+  "entry": "mon_module_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "205-djenu"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mon_module"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mon_module"
+}
