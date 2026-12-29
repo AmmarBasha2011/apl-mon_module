@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة mon_module للغة APL
 
 مكتبة mon_module للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mon_module`.
